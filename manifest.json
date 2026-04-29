@@ -1,0 +1,10 @@
+{
+  "name": "Croissance Registre",
+  "short_name": "Croissance",
+  "description": "Suivi de croissance et registre de santé des enfants",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f6fbff",
+  "theme_color": "#3478f6",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml"}]
+}
